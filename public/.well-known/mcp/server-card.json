@@ -1,7 +1,7 @@
 {
   "$schema": "https://modelcontextprotocol.io/schemas/server-card.json",
-  "name": "AICV Regional Intelligence MCP",
-  "description": "Structured agent access to Coachella Valley regional intelligence — nodes, briefs, reports, and economic context. This is the same MCP server advertised from aicoachellavalley.com. For AICV organizational and program information, read aicoachellavalley.org directly.",
+  "name": "AICV Historical Research MCP",
+  "description": "Dated Coachella Valley nodes, briefs, reports, and economic research. Confirm current facts with original sources. For AICV organizational and program information, read aicoachellavalley.org directly.",
   "endpoint": "https://mcp.aicoachellavalley.com/mcp",
   "supportedProtocolVersions": [
     "2025-06-18"
@@ -14,32 +14,20 @@
   ],
   "tools": [
     {
-      "name": "query_venues",
-      "description": "Filter Coachella Valley entities by city, subcategory, or agent intent"
-    },
-    {
       "name": "get_node",
-      "description": "Retrieve full record for a single entity by slug"
+      "description": "Retrieve a dated regional research node by slug. Confirm current facts with its original source."
     },
     {
       "name": "get_regional_brief",
-      "description": "Retrieve intelligence briefs by date or topic"
+      "description": "Retrieve dated regional briefs and their corrections from the AICV Research Archive."
     },
     {
       "name": "get_economic_context",
-      "description": "Valley-wide or city-filtered economic profile and context"
+      "description": "Retrieve dated economic research by city or valley-wide. Figures are historical observations."
     },
     {
       "name": "get_report",
-      "description": "Browse report metadata, then retrieve a full report body by slug"
-    },
-    {
-      "name": "route_query",
-      "description": "Natural language dispatcher for regional queries"
-    },
-    {
-      "name": "ask_the_desk",
-      "description": "Ask one AICV desk a question. Returns in-scope records with label, date, source and official contact, or says plainly that the question is outside coverage. Read-only. No bookings or payments."
+      "description": "Retrieve or browse historical regional research reports and their original dates."
     }
   ]
 }
